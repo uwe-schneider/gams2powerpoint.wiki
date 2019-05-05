@@ -114,44 +114,33 @@ At the end of the file which produce gnuplot or shademap files, place the follow
 
 To import the pictures from your GAMS run into POWERPOINT, open the Powerpoint file and enable the contained macro!
 
+![Enable Macro Dialog](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/enablemacrodialog_2.png)
+
 The power point interface uses a small macro compiled in Visual Basics. 
 
-The dialogs differ for different languages and between Office 2003 and earlier and Office 2007 and later.
+Then go to to the View tab, click on Macros, select EnterPictures, and click Run.
 
-In MS Office 2007 (and later), opening a ppt which contains the macro for ppt import will show the following option bar:
-
-click on Options ...
-
-Choose "Enable this content" and click "OK".
-
-The go to to the VIEW tab, click on MACROS, select EnterPictures, and click Run.
+![Enter Picture Macro](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/enterpicturesdialog_2.png)
 
 Now you are ready to use the picture adding macro.
 
-You can check your settings by going to "Tools" -- "Options" -- "Security" -- "Macro Security". Medium or lower security is required to run macros.
-
-If macros are enabled, you are ready to use them. Go to "Tools"  -- "Macro" -- "Macros.."
-
-and run the "EnterPictures"
-
- 
- 
-### Using the Picture adding Macro
-
-This gives you the following dialog:
+![Picture Adding Tool](https://github.com/uwe-schneider/gamstool-screenshots/blob/master/pictureaddingtool_2.png)
 
 Please check that the file path corresponds to your gams system. You can change and save it through the "Save Filepath and name" button.
 
 Gnuplot figures and shaded maps can be loaded simultaneously 
 
-You can click on Insert Pictures to load all gnuplot or shademap pictures of your gams run in power point or you can delete are slides in your power point file.
+You can click on Insert Pictures to load all gnuplot or shademap pictures of your gams run in power point or you can also delete all slides in your power point file.
 
 ## Errors
+
+If the slides do not load, 
 
 a) Examine that the specified file path corresponds to the path to your active gams system
 
 b) Check that all picture files which are specified in the file gams_ppt_list.txt exist and can be viewed. Picture files listed with 0KB may be empty files which will not work.
 
+c) Make sure you have the normal view selected in your ppt file. 
  
 
 ## Examples
