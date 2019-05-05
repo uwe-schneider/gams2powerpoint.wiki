@@ -11,7 +11,7 @@ Welcome to the gams2powerpoint wiki!
 
 Other GAMS interfaces
 
-| [GAMS2Gnuplot](https://github.com/uwe-schneider/gnuplotxyz/wiki#gnuplotxyzgms) | GAMS2ShadeMap  | GAMS2Powerpoint  | GAMS2GAMS  | GAMS Memory |
+| [GAMS2Gnuplot](https://github.com/uwe-schneider/gnuplotxyz/wiki#gnuplotxyzgms) | [GAMS2Shademap](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  | GAMS2Powerpoint  | [GAMS2GAMS](https://github.com/uwe-schneider/gams2gams/wiki#a-gams-utility-to-write-gams-data-to-external-files)  | [GAMS Memory](https://github.com/uwe-schneider/gamsmemory/wiki#gams-memory-analysis-tool) |
 |:-:|---|---|---|---|
 
 ## Description  (back to top)
