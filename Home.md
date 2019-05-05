@@ -157,4 +157,4 @@ Run [example_multi_ppt_plot.gms](https://raw.githubusercontent.com/uwe-schneider
 
 Open the ppt template and execute the contained macro. The slides should look as in this file [multirun_slides.ppt](https://github.com/uwe-schneider/gams2powerpoint/raw/master/multirun_slides.ppt)
 
-Print slides using handout options with 4 handouts per page [multirun_slides.pdf](https://github.com/uwe-schneider/gams2powerpoint/raw/master/multirun_slides.pdf) [multirun_slides.pdf](x-github-client://openRepo/https://github.com/uwe-schneider/gams2powerpoint?branch=master&filepath=multirun_slides.pdf) 
+Print slides using handout options with 4 handouts per page [multirun_slides.pdf](https://github.com/uwe-schneider/gams2powerpoint/raw/master/multirun_slides.pdf) 
