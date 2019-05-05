@@ -22,7 +22,7 @@ The tools available here were developed by Uwe A. Schneider, Ingo Huck, and Delf
 
 * [GAMS to Gnuplot (Gnuplotxyz)](https://github.com/uwe-schneider/gnuplotxyz/wiki#gnuplotxyzgms)
 * [GAMS to ShadeMap](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)
-* Option 1: Phyton based program to automatically make ppt slides (Contributed by Delf Neubersch). To use this option, save the following two files in the .\inclib subdirectory of your gams system directory: compileppt.exe, default.pptx
+* Option 1: Phyton based program to automatically make ppt slides (Contributed by Delf Neubersch). To use this option, save the following two files in the .\inclib subdirectory of your gams system directory: [compileppt.exe](https://github.com/uwe-schneider/gams2powerpoint/raw/master/compileppt.exe), [gams_direct.pptx](https://github.com/uwe-schneider/gams2powerpoint/raw/master/gams_direct.pptx)
 * Option 2: [Powerpoint file with macro](https://github.com/uwe-schneider/gams2powerpoint/raw/master/gams_macro.ppt) for loading and emptying gnuplot figures and shaded maps (Contributed by Ingo Huck)
 
 ## Gams Syntax
@@ -33,16 +33,20 @@ for Shademap:   `$setglobal sm_ppt yes`
 
 The above command inside your GAMS program saves all graphs produced by `$libinclude gnuplotxyz ...` / `$libinclude shademap ...`  as picture files in your working directory with automatically different file names. In addition, all file names and file locations will be written into a text file. These text files are named gams_ppt_list.txt and reside in the /inclib subdirectory of your gams system.
 
-By gnuplot default and always for shademap, the picture format will be the memory sparing EMF. If you want other formats for gnuplot figures (i.e. GIF), you have to use the following statements in addition to the one above. Note that other formats have not been tested and may produce errors. 
+By gnuplot default and always for shademap, the picture format will be a memory sparing vector format (EMF). If you want other formats for gnuplot figures (i.e. GIF), you have to use an additional terminal statement. Note that other formats have not been tested and may produce errors. 
 
 `$setglobal gp_term <terminal name>`
 
-Slide titles
+`$libinclude gnuplotxyz <parameter/variable.suffix>`
+
+### Adding Slide titles
 
 The title of the plot will be put as text box on each slide. The following text format modifiers can be used to determine the appearance of the slide title:
 
 `$setglobal gp_ppt_fontname     "Times New Roman"`
+
 `$setglobal gp_ppt_fontsize        25`
+
 `$setglobal gp_ppt_boldfont       yes`
 
 The content of the title is determined through `gp_title` [and `gp_loop1`, ...,  `gp_loop4` if loops are involved] as described on the  Gnuplot interface pages.
@@ -50,9 +54,14 @@ The content of the title is determined through `gp_title` [and `gp_loop1`, ..., 
 The option `gp_ppt_boldfont` only works with the powerpoint macro.
 Multiple execution of the same plot file
 
-Occasionally, one runs the same plot producing file on different data sets in order to compare specific plots across different runs. If one uses only the $setglobal gp_ppt yes option, he/she could sequentially insert the entire figures produced by each run in one ppt file. However, this order would make a comparison difficult. To ease comparison across runs, one may want to order the slides in a specific way, where each slide is repeated for all runs before showing the next slide. To achieve such an order, the follwoing additional syntax must be used:
+### Slide Set Comparison 
+
+Sometimes, one executes the same plotting program on different data sets (e.g. restarting from different model solutions) in order to compare plots across different runs. If one uses only `$setglobal gp_ppt yes`, one could combine the entire set of figures in one ppt file (e.g. slide1, ..., slide10, slide1, ..., slide10, slide1, ..., slide10). However, this order would make a comparison difficult because corresponding slides would not be adjacent. To facilitate comparison across runs, one may want to have the  the slides in a specific way, where each slide is repeated for all runs before showing the next slide (e.g. slide1, slide1, slide1, ..., slide10, slide10, slide10). To achieve such an order, the following syntax must be used:
 
 `$setglobal gp_ppt_a   b`
+
+`$libinclude gnuplotxyz <parameter/variable.suffix>`
+
 
 where a and b have to be numbers between 1 and 9. a identifies how many comparison runs you have (Note that 2,3,4,6, and 9 runs go well with the print handout option in MS PowerPoint). b identifies the current run. For example, one could have the four following statements for four comparison runs, which should be executed one after another.
 
@@ -70,7 +79,6 @@ Last run (perhaps using restart file a4)
 
 `*$setglobal gp_ppt_4    1`
 
-
 `*$setglobal gp_ppt_4    2`
 
 `*$setglobal gp_ppt_4    3`
@@ -78,7 +86,6 @@ Last run (perhaps using restart file a4)
 `$setglobal gp_ppt_4    4`
 
 The title of each comparison run can be added to the existing plot title of the slide by using
-
 
 `$setglobal gp_ppt_1_name  " for population growth"`
 
@@ -89,7 +96,7 @@ The title of each comparison run can be added to the existing plot title of the 
 `$setglobal gp_ppt_4_name  " for mars people landing"`
 
  
-1) Automatic PowerPoint Import   (back to top)
+### Automatic PowerPoint Import
 
 The default name of the powerpoint file is gams_slides.pptx and will be created in the project directory.
 
@@ -101,12 +108,12 @@ At the end of the file which produce gnuplot or shademap files, place the follow
 
 `$libinclude gnuplotxyz compileppt`
  
-2) Manual PowerPoint Import with Macros   (back to top)
 
-To import the pictures from your GAMS run into POWERPOINT, open the Powerpoint file  
-Enabling Macro Execution
+### Manual PowerPoint Import with Macros
 
-The power point interface uses a small macro compiled in Visual Basics. To use it, you have to enable macros.
+To import the pictures from your GAMS run into POWERPOINT, open the Powerpoint file and enable the contained macro!
+
+The power point interface uses a small macro compiled in Visual Basics. 
 
 The dialogs differ for different languages and between Office 2003 and earlier and Office 2007 and later.
 
@@ -120,12 +127,6 @@ The go to to the VIEW tab, click on MACROS, select EnterPictures, and click Run.
 
 Now you are ready to use the picture adding macro.
 
- 
-
-In MS Office 2003, if you get the following dialog
-
-click on "Enable Macro". If you don't get the dialog, your security settings are either too strong or too weak.
-
 You can check your settings by going to "Tools" -- "Options" -- "Security" -- "Macro Security". Medium or lower security is required to run macros.
 
 If macros are enabled, you are ready to use them. Go to "Tools"  -- "Macro" -- "Macros.."
@@ -133,9 +134,8 @@ If macros are enabled, you are ready to use them. Go to "Tools"  -- "Macro" -- "
 and run the "EnterPictures"
 
  
-
  
-Using the Picture adding Macro
+### Using the Picture adding Macro
 
 This gives you the following dialog:
 
@@ -144,7 +144,8 @@ Please check that the file path corresponds to your gams system. You can change 
 Gnuplot figures and shaded maps can be loaded simultaneously 
 
 You can click on Insert Pictures to load all gnuplot or shademap pictures of your gams run in power point or you can delete are slides in your power point file.
-Errors
+
+## Errors
 
 a) Examine that the specified file path corresponds to the path to your active gams system
 
