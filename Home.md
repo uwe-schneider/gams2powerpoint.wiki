@@ -9,7 +9,10 @@ Welcome to the gams2powerpoint wiki!
 * Macro based PowerPoint Import
 * Examples
 
-Other GAMS interfaces  from/to:  ShadeMap   Gnuplot   Stata    Powerpoint    Html    Awk
+Other GAMS interfaces
+|GAMS2Gnuplot|GAMS2ShadeMap|GAMS2Powerpoint| GAMS Memory|GAMS2GAMS|
+|---	|---	|---	|---	|---	|
+
 
 ## Description  (back to top)
 
