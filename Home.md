@@ -14,21 +14,18 @@ Other GAMS interfaces
 | [GAMS2Gnuplot](https://github.com/uwe-schneider/gnuplotxyz/wiki#gnuplotxyzgms) | [GAMS2Shademap](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)  | [GAMS2Powerpoint](https://github.com/uwe-schneider/gams2powerpoint/wiki#gams-to-gnuplotshademap-to-powerpoint)  | [GAMS2GAMS](https://github.com/uwe-schneider/gams2gams/wiki#a-gams-utility-to-write-gams-data-to-external-files)  | [GAMS Memory](https://github.com/uwe-schneider/gamsmemory/wiki#gams-memory-analysis-tool) |
 |:-:|---|---|---|---|
 
-## Description  (back to top)
+## Description
 
 The tools available here were developed by Uwe A. Schneider, Ingo Huck, and Delf Neubersch and allow users to put gnuplot figures and shademap plots obtained from GAMS runs into powerpoint.  Please report bugs, improvements, or other comments to uwe.schneider{at}uni-hamburg.de. 
 
-## Download  (back to top)
+## Download
 
-GAMS to Gnuplot: Gnuplotxyz
+* [GAMS to Gnuplot (Gnuplotxyz)](https://github.com/uwe-schneider/gnuplotxyz/wiki#gnuplotxyzgms)
+* [GAMS to ShadeMap](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap)
+* Option 1: Phyton based program to automatically make ppt slides (Contributed by Delf Neubersch). To use this option, save the following two files in the .\inclib subdirectory of your gams system directory: compileppt.exe, default.pptx
+* Option 2: [Powerpoint file with macro](https://github.com/uwe-schneider/gams2powerpoint/raw/master/gams_macro.ppt) for loading and emptying gnuplot figures and shaded maps (Contributed by Ingo Huck)
 
-GAMS to ShadeMap
-
-### Option 1: Phyton based program to automatically make ppt slides (Contributed by Delf Neubersch). To use this option, save the following two files in the .\inclib subdirectory of your gams system directory: compileppt.exe, default.pptx
-
-### Option 2: Powerpoint file  with Macro for loading and emptying gnuplot figures and shaded maps (Contributed by Ingo Huck)
-
-## Gams Syntax  (back to top)
+## Gams Syntax
 
 for Gnuplot:    `$setglobal gp_ppt yes`
 
