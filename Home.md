@@ -2,8 +2,8 @@ Welcome to the gams2powerpoint wiki!
 
 # GAMS to Gnuplot/Shademap to PowerPoint
 
-* [Description](https://github.com/uwe-schneider/gams2powerpoint/wiki#description--back-to-top)
-* [Download]() 
+* [Description](https://github.com/uwe-schneider/gams2powerpoint/wiki#description)
+* [Download](https://github.com/uwe-schneider/gams2powerpoint/wiki#download) 
 * [GAMS Syntax](https://github.com/uwe-schneider/gams2powerpoint/wiki#gams-syntax)
 * [Automatic Powerpoint Import](https://github.com/uwe-schneider/gams2powerpoint/wiki#automatic-powerpoint-import)
 * [Macro based Powerpoint Import](https://github.com/uwe-schneider/gams2powerpoint/wiki#manual-powerpoint-import-with-macros)
@@ -145,17 +145,16 @@ c) Make sure you have the normal view selected in your ppt file.
 
 ## Examples
 
-1 Combined gnuplot and shademap figures from single run
+### 1 Combined gnuplot and shademap figures from single run
 
-example_ppt.gms 
+[example_ppt.gms](https://raw.githubusercontent.com/uwe-schneider/gams2powerpoint/master/example_ppt.gms) 
 
 Note: You must install shademap and gnuplotxyz and extract these files in the gislib subdirectory of your GAMS system directory!
 
-2 Multiple gnuplot figures for 4 comparison runs
+### 2 Multiple gnuplot figures for 4 comparison runs
 
-Run example_multi_ppt_plot.gms four times and activate each time the corresponding $setglobal gp_ppt_4 statement.
+Run [example_multi_ppt_plot.gms](https://raw.githubusercontent.com/uwe-schneider/gams2powerpoint/master/example_multi_ppt_plot.gms) four times and activate each time the corresponding `$setglobal gp_ppt_4` statement.
 
-Open the ppt template and execute the contained macro. The slides should look as in this file web_multirestart.ppt
+Open the ppt template and execute the contained macro. The slides should look as in this file [multirun_slides.ppt](https://github.com/uwe-schneider/gams2powerpoint/raw/master/multirun_slides.ppt)
 
-Print slides using handout options with 4 handouts per page (multirun_slides.pdf)
-
+Print slides using handout options with 4 handouts per page [multirun_slides.pdf](https://github.com/uwe-schneider/gams2powerpoint/raw/master/.pdf)
