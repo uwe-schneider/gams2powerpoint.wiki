@@ -2,8 +2,8 @@ Welcome to the gams2powerpoint wiki!
 
 # GAMS to Gnuplot/Shademap to PowerPoint
 
-* Description
-* Download 
+* [Description](https://github.com/uwe-schneider/gams2powerpoint/wiki#description--back-to-top)
+* [Download]() 
 * GAMS Syntax
 * Automatic PowerPoint Import
 * Macro based PowerPoint Import
