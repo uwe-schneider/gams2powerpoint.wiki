@@ -4,10 +4,11 @@ Welcome to the gams2powerpoint wiki!
 
 * [Description](https://github.com/uwe-schneider/gams2powerpoint/wiki#description--back-to-top)
 * [Download]() 
-* GAMS Syntax
-* Automatic PowerPoint Import
-* Macro based PowerPoint Import
-* Examples
+* [GAMS Syntax](https://github.com/uwe-schneider/gams2powerpoint/wiki#gams-syntax)
+* [Automatic Powerpoint Import](https://github.com/uwe-schneider/gams2powerpoint/wiki#automatic-powerpoint-import)
+* [Macro based Powerpoint Import](https://github.com/uwe-schneider/gams2powerpoint/wiki#manual-powerpoint-import-with-macros)
+* [Errors](https://github.com/uwe-schneider/gams2powerpoint/wiki#errors)
+* [Examples](https://github.com/uwe-schneider/gams2powerpoint/wiki#examples)
 
 Other GAMS interfaces
 
