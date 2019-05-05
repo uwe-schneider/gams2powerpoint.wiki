@@ -149,7 +149,7 @@ c) Make sure you have the normal view selected in your ppt file.
 
 [example_ppt.gms](https://raw.githubusercontent.com/uwe-schneider/gams2powerpoint/master/example_ppt.gms) 
 
-Note: You must install shademap and gnuplotxyz and extract these files in the gislib subdirectory of your GAMS system directory!
+Note: You must install shademap and gnuplotxyz and extract [these files](https://github.com/uwe-schneider/gams2powerpoint/raw/master/worldcountries.zip) in the gislib subdirectory of your GAMS system directory!
 
 ### 2 Multiple gnuplot figures for 4 comparison runs
 
