@@ -96,7 +96,7 @@ The title of each comparison run can be added to the existing plot title of the 
 `$setglobal gp_ppt_4_name  " for mars people landing"`
 
  
-### Automatic PowerPoint Import
+## Automatic PowerPoint Import
 
 The default name of the powerpoint file is gams_slides.pptx and will be created in the project directory.
 
@@ -109,7 +109,7 @@ At the end of the file which produce gnuplot or shademap files, place the follow
 `$libinclude gnuplotxyz compileppt`
  
 
-### Manual PowerPoint Import with Macros
+## Manual PowerPoint Import with Macros
 
 To import the pictures from your GAMS run into POWERPOINT, open the Powerpoint file and enable the contained macro!
 
