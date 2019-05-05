@@ -17,17 +17,18 @@ Other GAMS interfaces
 ## Description  (back to top)
 
 The tools available here were developed by Uwe A. Schneider, Ingo Huck, and Delf Neubersch and allow users to put gnuplot figures and shademap plots obtained from GAMS runs into powerpoint.  Please report bugs, improvements, or other comments to uwe.schneider{at}uni-hamburg.de. 
-Download  (back to top)
+
+## Download  (back to top)
 
 GAMS to Gnuplot: Gnuplotxyz
 
 GAMS to ShadeMap
 
-Option 1: Phyton based program to automatically make ppt slides (Contributed by Delf Neubersch). To use this option, save the following two files in the .\inclib subdirectory of your gams system directory: compileppt.exe, default.pptx
+### Option 1: Phyton based program to automatically make ppt slides (Contributed by Delf Neubersch). To use this option, save the following two files in the .\inclib subdirectory of your gams system directory: compileppt.exe, default.pptx
 
-Option 2: Powerpoint file  with Macro for loading and emptying gnuplot figures and shaded maps (Contributed by Ingo Huck)
+### Option 2: Powerpoint file  with Macro for loading and emptying gnuplot figures and shaded maps (Contributed by Ingo Huck)
 
-Gams Syntax  (back to top)
+## Gams Syntax  (back to top)
 
 for Gnuplot:    `$setglobal gp_ppt yes`
 
@@ -35,7 +36,7 @@ for Shademap:   `$setglobal sm_ppt yes`
 
 The above command inside your GAMS program saves all graphs produced by `$libinclude gnuplotxyz ...` / `$libinclude shademap ...`  as picture files in your working directory with automatically different file names. In addition, all file names and file locations will be written into a text file. These text files are named gams_ppt_list.txt and reside in the /inclib subdirectory of your gams system.
 
-By gnuplot default and always for shademap, the picture format will be the memory sparing EMF.  If you want other formats for gnuplot figures (i.e. GIF), you have to use the following statements in addition to the one above. Note that other formats have not been tested and may produce errors. 
+By gnuplot default and always for shademap, the picture format will be the memory sparing EMF. If you want other formats for gnuplot figures (i.e. GIF), you have to use the following statements in addition to the one above. Note that other formats have not been tested and may produce errors. 
 
 `$setglobal gp_term <terminal name>`
 
