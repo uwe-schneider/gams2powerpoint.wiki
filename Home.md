@@ -10,9 +10,9 @@ Welcome to the gams2powerpoint wiki!
 * Examples
 
 Other GAMS interfaces
-|GAMS2Gnuplot|GAMS2ShadeMap|GAMS2Powerpoint| GAMS Memory|GAMS2GAMS|
-|---	|---	|---	|---	|---	|
 
+| [GAMS2Gnuplot](https://github.com/uwe-schneider/gnuplotxyz/wiki#gnuplotxyzgms) | GAMS2ShadeMap  | GAMS2Powerpoint  | GAMS2GAMS  | GAMS Memory |
+|:-:|---|---|---|---|
 
 ## Description  (back to top)
 
