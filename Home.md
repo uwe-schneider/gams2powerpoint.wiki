@@ -27,8 +27,9 @@ The tools available here were developed by Uwe A. Schneider, Ingo Huck, and Delf
 
 * Install [GAMS to Gnuplot (Gnuplotxyz)](https://github.com/uwe-schneider/gnuplotxyz/wiki#gnuplotxyzgms) for import of gnuplot figures into powerpoint
 * Install [GAMS to ShadeMap](https://github.com/uwe-schneider/gams2shademap/wiki#gams-to-shademap) for import of geographic maps into powerpoint
-* Option 1 (fully automatic): Phyton based program to automatically make ppt slides (Contributed by Delf Neubersch). To use this option, save the following two files in the .\inclib subdirectory of your gams system directory: [compileppt.exe](https://github.com/uwe-schneider/gams2powerpoint/raw/master/compileppt.exe), [gams_direct.pptx](https://github.com/uwe-schneider/gams2powerpoint/raw/master/gams_direct.pptx)
-* Option 2 (semi-automatic): [Powerpoint file with macro](https://github.com/uwe-schneider/gams2powerpoint/raw/master/gams_macro.ppt) for loading and emptying gnuplot figures and shaded maps (Contributed by Ingo Huck)
+* Fully automatic import: Phyton based program to automatically make ppt slides (Contributed by Delf Neubersch). To use this option, save the following two files in the .\inclib subdirectory of your gams system directory: [compileppt.exe](https://github.com/uwe-schneider/gams2powerpoint/raw/master/compileppt.exe), [gams_direct.pptx](https://github.com/uwe-schneider/gams2powerpoint/raw/master/gams_direct.pptx)
+* Semi-automatic import: [Powerpoint file with macro](https://github.com/uwe-schneider/gams2powerpoint/raw/master/gams_macro.ppt) for loading and emptying gnuplot figures and shaded maps (Contributed by Ingo Huck). This option requires very little effort to import figures.
+
 
 ## Gams Syntax
 
