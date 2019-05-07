@@ -21,7 +21,7 @@ Other GAMS interfaces
 
 ## Description
 
-The tools available here were developed by Uwe A. Schneider, Ingo Huck, and Delf Neubersch and allow users to put gnuplot figures and shademap plots obtained from GAMS runs into powerpoint.  Please report bugs, improvements, or other comments to uwe.schneider{at}uni-hamburg.de. 
+The tools available here were developed by Uwe A. Schneider, Ingo Huck, and Delf Neubersch. GAMS to powerpoint allows GAMS users to automatically insert large numbers of gnuplot figures and shademap plots obtained from GAMS runs into powerpoint.  Please report bugs, improvements, or other comments to uwe.schneider{at}uni-hamburg.de. 
 
 ## Download
 
